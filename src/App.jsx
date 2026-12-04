@@ -139,6 +139,18 @@ const PROJECTS = [
     repo: "https://github.com/GeneSys-fatec/API-4DSM",
     color: "#f59e0b"
   },
+  {
+    name: "Geomash",
+    year: "2026",
+    emoji: "📡",
+    description: {
+      pt: "Aplicação web de planejamento e otimização de cobertura de rádio em redes de distribuição de energia para a Tecsys. A partir de dados geográficos, recomenda os melhores locais para instalação de gateways, com indicadores de cobertura, custo e comparação de cenários.",
+      en: "Web application for radio coverage planning and optimization in power distribution networks, built for Tecsys. Using geographic data, it recommends the best gateway sites, with coverage and cost indicators and scenario comparison."
+    },
+    techs: ["Flutter", "Dart", "TypeScript", "Python", "PostgreSQL", "PostGIS"],
+    repo: "https://github.com/Equipe-Beavers/API-5-Sem-Tecsys",
+    color: "#06b6d4"
+  },
 ];
 
 const PROFESSIONAL_EXPERIENCES = [
@@ -388,7 +400,7 @@ export default function Portfolio() {
                 <p style={{ color: "#94a3b8", fontSize: 15, lineHeight: 1.9, marginBottom: 20 }}>{t.aboutP1}</p>
                 <p style={{ color: "#94a3b8", fontSize: 15, lineHeight: 1.9, marginBottom: 32 }}>{t.aboutP2}</p>
                 <div className="strow" style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
-                  {[{ num: "4+", label: t.statProjects }, { num: "10+", label: t.statTechs }, { num: "2+", label: t.statYears }].map(s => (
+                  {[{ num: "5+", label: t.statProjects }, { num: "10+", label: t.statTechs }, { num: "2+", label: t.statYears }].map(s => (
                     <div key={s.label} style={{ textAlign: "center" }}>
                       <div style={{ fontFamily: "'Playfair Display', serif", fontSize: 36, fontWeight: 700, color: "#f97316" }}>{s.num}</div>
                       <div style={{ color: "#64748b", fontSize: 13, fontWeight: 500 }}>{s.label}</div>
